@@ -1,0 +1,6 @@
+{
+  "name": "Omega International School",
+  "description": "The official school website and operations portal for Omega International, featuring a faculty directory, events calendar, student and administrator portal for attendance and grades, and announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
